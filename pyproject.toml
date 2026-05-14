@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "api-auto-framework"
+version = "0.1.0"
+description = "Python REST API automation test framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "httpx>=0.26",
+    "pydantic>=2.0",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "allure-pytest>=2.13",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

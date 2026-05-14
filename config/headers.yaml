@@ -1,0 +1,4 @@
+common:
+  Accept: application/json
+  Content-Type: application/json
+  User-Agent: api-auto-framework/0.1.0

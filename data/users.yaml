@@ -1,0 +1,5 @@
+create_users:
+  - name: ALiang
+    email: aliang@example.com
+  - name: Tester
+    email: tester@example.com
